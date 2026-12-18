@@ -167,6 +167,7 @@ function DetailsInterface(settingsModel) {
                                 Settings.prototype.isSettings(settings) &&
                                 Login.prototype.getStore(login, "enableOTP") &&
                                 login.fields.otp &&
+                                typeof login.fields.otp === "object" &&
                                 login.fields.otp.params.type === "totp"
                             ) {
                                 // update progress
